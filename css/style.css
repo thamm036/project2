@@ -1,0 +1,429 @@
+/*Fonts*/
+@font-face {
+    font-family: "Poppins Med";
+    src: url(../fonts/Poppins/Poppins-Medium.ttf) format("truetype");
+    font-style: normal;
+    font-weight: 100 900;
+}
+
+@font-face {
+    font-family: "Poppins SB";
+    src: url(../fonts/Poppins/Poppins-SemiBold.ttf) format("truetype");
+    font-style: normal;
+    font-weight: 100 900;
+}
+
+@font-face {
+    font-family: "Poppins Bold";
+    src: url(../fonts/Poppins/Poppins-Bold.ttf) format("truetype");
+    font-style: normal;
+    font-weight: 100 900;
+}
+
+@font-face {
+    font-family: "Squada One";
+    src: url(../fonts/SquadaOne/SquadaOne-Regular.ttf) format("truetype");
+    font-style: normal;
+}
+
+/*Website General*/
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    background: radial-gradient(90.47% 70.73% at 49.97% 50%, #26211C 25%, #151210 75%);
+}
+
+.container {
+    margin: 20px 40px;
+}
+
+section {
+    margin-top: 20px;
+    margin-bottom: 150px;
+    position: relative;
+}
+
+h2 {
+    font-family: "Squada One";
+    font-size: 64px;
+    font-style: normal;
+    text-transform: uppercase;
+    margin-bottom: 60px;
+    color: #F2EBE3;
+
+}
+
+/*Navigation Menu*/
+.menu {
+    height: 100px;
+    width: 100%;
+    background-color: #151210;
+    border-bottom: 2px solid rgba(242, 235, 227, 0.20);
+    position: fixed;
+    top: 0px;
+    z-index: 9;
+}
+
+a {
+    text-decoration: none;
+    color: #F2EBE3;
+}
+
+.navi {
+    font-family: "Poppins SB";
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 600;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    gap: 25px;
+    text-transform: uppercase;
+}
+
+.navi a {
+    transition: 0.2s;
+}
+
+.navi a:hover {
+    color: #FB44B0;
+}
+
+a.home {
+    font-family: "Squada One";
+    font-size: 64px;
+    font-style: normal;
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translate(20px, -50%);
+    text-rendering: geometricPrecision;
+    color: #FB44B0;
+    transition: 0.2s;
+}
+
+a.home:hover {
+    -webkit-text-stroke: 1px rgba(242, 235, 227, 0.20);
+    text-shadow: 0 0 24px rgba(251, 68, 176, 0.40);
+}
+
+a.listen {
+    font-family: "Poppins Bold";
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 700;
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    transform: translate(-20px, 10px);
+    padding: 10px 25px;
+    border-radius: 20px;
+    text-transform: uppercase;
+    color: #151210;
+    border: 2px solid rgba(242, 235, 227, 0.20);
+    background: #FB44B0;
+    box-shadow: 0 0 24px 2px rgba(251, 68, 176, 0.40);
+    transition: 0.2s;
+}
+
+a.listen:hover {
+    color: #F2EBE3;
+    background: #151210;
+    border: 2px solid rgba(185, 159, 134, 0.20);
+    box-shadow: 0 0 20px 4px rgba(185, 159, 134, 0.20);
+}
+
+/*Home*/
+#home {
+    position: relative
+}
+
+.hero {
+    width: 100%;
+    object-fit: contain;
+    position: relative;
+}
+
+.title {
+    top: 80px;
+    left: 30px;
+    position: absolute;
+}
+
+.WTdates {
+    bottom: 60px;
+    right: 40px;
+    position: absolute;
+    text-align: center;
+}
+
+.WTdates h1 {
+    color: #F2EBE3;
+    font-family: "Squada One";
+    font-size: 140px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 140px;
+    letter-spacing: -6.4px;
+    text-transform: uppercase;
+}
+
+#home h2 {
+    color: #F2EBE3;
+    text-shadow: 0 0 20px rgba(251, 68, 176, 0.40);
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: rgba(242, 235, 227, 0.20);
+    font-family: "Poppins SB";
+    font-size: 72px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 20px;
+    letter-spacing: -2.88px;
+    text-transform: uppercase;
+}
+
+#home .WTdate {
+    color: #FB44B0;
+    font-family: "Squada One";
+    font-size: 100px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 100px;
+    letter-spacing: -4px;
+    text-transform: uppercase;
+}
+
+.line {
+    width: 796px;
+    height: 4px;
+    background: #F2EBE3;
+    margin-bottom: 40px;
+}
+
+h1.album {
+    color: #FB44B0;
+    -webkit-text-stroke-width: 4px;
+    -webkit-text-stroke-color: rgba(242, 235, 227, 0.20);
+    text-shadow: 0 0 20px rgba(251, 68, 176, 0.40);
+    font-family: "Squada One";
+    font-size: 400px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 400px;
+    top: 100px;
+    left: 20px
+}
+
+.star {
+    position: absolute;
+    top: 170px;
+    left: 165px;
+    z-index: 8;
+}
+
+
+
+/*Tour*/
+.ticketGrid {
+    display: flex;
+    gap: 20px;
+}
+
+.ticketColumn {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.show {
+    height: 150px;
+    width: 787px;
+    background-color: #151210;
+    border: 1px solid rgba(185, 159, 134, 0.20);
+    border-radius: 20px;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+}
+
+#tour .p {
+    font-family: "Poppins SB";
+    font-size: 32px;
+    color: #F2EBE3;
+}
+
+.details {
+    top: 50px;
+    left: 150px;
+    /*transform: translate(-80%, -80%);*/
+    position: absolute;
+}
+
+p.city {
+    font-family: "Poppins SB";
+    font-size: 32px;
+    font-weight: 600;
+    font-style: normal;
+    color: #F2EBE3;
+}
+
+p.location {
+    font-family: "Poppins Med";
+    font-size: 20px;
+    font-weight: 500;
+    font-style: normal;
+    color: #B8B8B8;
+}
+
+.date {
+    font-family: "Poppins SB";
+    font-style: normal;
+    color: #F2EBE3;
+    position: absolute;
+    top: 50%;
+    left: 10px;
+    transform: translate(10px, -50%);
+}
+
+p.month {
+    font-size: 24px;
+    font-weight: 500;
+}
+p.day {
+    font-size: 64px;
+    font-weight: 600;
+}
+
+.tickets {
+    font-family: "Poppins Bold";
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 700;
+    color: #151210;
+    text-transform: uppercase;
+    display: inline-flex;
+    padding: 14px 40px;
+    align-items: center;
+    border-radius: 100px;
+    border: 2px solid rgba(242, 235, 227, 0.20);
+    background: #FB44B0;
+    right: 20px;
+    top: 20px;
+    transform: translate(-10px, 10px);
+    position: absolute;
+    transition: 0.2s;
+}
+
+.tickets:hover {
+    box-shadow: 0 0 24px 2px rgba(251, 68, 176, 0.40);
+}
+
+#tour a.button {
+    font-family: "Poppins Med";
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    transform: translate(10px, 10px);
+    color: #F2EBE3;
+    padding: 13px 36px;
+    border-radius: 100px;
+    border: 1px solid rgba(242, 235, 227, 0.20);
+    background: #151210;
+    text-transform: uppercase;
+}
+
+/*Videos*/
+#videos {
+    font-family: "Poppins SB";
+    font-size: 24px;
+    font-weight: 600;
+    color: #F2EBE3;
+    font-style: normal;
+    transition: 0.2s;
+}
+
+#videos a:hover {
+    color: #FB44B0;
+}
+
+.videoGrid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.videoRow {
+    display: flex;
+    gap: 20px;
+}
+
+.video {
+    height: 291px;
+    width: 518px;
+    object-fit: contain;
+    border-radius: 20px;
+    border: 1px solid rgba(185, 159, 134, 0.20);
+    box-shadow: 0 0 20px 4px rgba(185, 159, 134, 0.20);
+    margin-bottom: 10px;
+}
+
+/*Shop*/
+.shopGrid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 60px;
+    row-gap: 80px
+}
+
+.itemBox {
+    height: 400px;
+    width: 350px;
+    display: flex;
+    flex-direction: column;
+    color: #F2EBE3;
+    font-family: "Poppins SB";
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.itemBox:hover {
+    color: #FB44B0;
+}
+
+.itemBox img{
+    height: 280px;
+    width: 280px;
+    object-fit: contain;
+    margin-bottom: 20px;
+}
+
+.itemBox .price {
+    margin-top: auto;
+}
+
+#shop a.button {
+    font-family: "Poppins Med";
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    transform: translate(10px, 10px);
+    color: #F2EBE3;
+    padding: 13px 36px;
+    border-radius: 100px;
+    border: 1px solid rgba(242, 235, 227, 0.20);
+    background: #151210;
+    text-transform: uppercase;
+}
